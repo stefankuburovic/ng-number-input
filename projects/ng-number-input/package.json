@@ -1,0 +1,31 @@
+{
+  "name": "@stefankuburovic/ng-number-input",
+  "version": "1.0.0",
+  "description": "Number and currency inputs for Angular forms: thousand separators, decimal marker, prefix and suffix while typing, a plain number in the form control. Locale-aware, signals, zoneless, no dependencies.",
+  "keywords": [
+    "angular",
+    "input",
+    "number",
+    "currency",
+    "mask",
+    "thousand-separator",
+    "forms",
+    "zoneless",
+    "signals"
+  ],
+  "license": "MIT",
+  "author": "Stefan Kuburovic",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stefankuburovic/ng-number-input.git"
+  },
+  "homepage": "https://github.com/stefankuburovic/ng-number-input#readme",
+  "bugs": {
+    "url": "https://github.com/stefankuburovic/ng-number-input/issues"
+  },
+  "peerDependencies": {
+    "@angular/core": ">=20.2.0",
+    "@angular/forms": ">=20.2.0"
+  },
+  "sideEffects": false
+}

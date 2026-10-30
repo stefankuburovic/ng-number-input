@@ -1,0 +1,37 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "cli": {
+    "packageManager": "npm",
+    "analytics": false
+  },
+  "newProjectRoot": "projects",
+  "projects": {
+    "ng-number-input": {
+      "projectType": "library",
+      "root": "projects/ng-number-input",
+      "sourceRoot": "projects/ng-number-input/src",
+      "prefix": "ng",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:ng-packagr",
+          "configurations": {
+            "production": {
+              "tsConfig": "projects/ng-number-input/tsconfig.lib.prod.json"
+            },
+            "development": {
+              "tsConfig": "projects/ng-number-input/tsconfig.lib.json"
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "test": {
+          "builder": "@angular/build:unit-test",
+          "options": {
+            "tsConfig": "projects/ng-number-input/tsconfig.spec.json"
+          }
+        }
+      }
+    }
+  }
+}
