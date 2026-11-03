@@ -5,7 +5,7 @@
     "build": "ng build ng-number-input && node scripts/strip-tslib.mjs",
     "size": "node scripts/size.mjs",
     "test": "ng test --watch=false",
-    "pack": "npm run build && cd dist/ng-number-input && npm pack",
+    "pack": "npm run build && cd dist/ng-number-input && npm pack --pack-destination ../..",
     "release": "npm test && npm run build && cd dist/ng-number-input && npm publish --access public"
   },
   "private": true,
