@@ -1,6 +1,6 @@
 {
-  "name": "@stefankuburovic/ng-number-input",
-  "version": "1.0.0",
+  "name": "@kuburovicstefan/ng-number-input",
+  "version": "1.0.1",
   "description": "Number and currency inputs for Angular forms: thousand separators, decimal marker, prefix and suffix while typing, a plain number in the form control. Locale-aware, signals, zoneless, no dependencies.",
   "keywords": [
     "angular",

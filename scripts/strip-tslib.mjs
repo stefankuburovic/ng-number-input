@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 
 const path = 'dist/ng-number-input/package.json';
 const manifest = JSON.parse(readFileSync(path, 'utf8'));
-if (readFileSync('dist/ng-number-input/fesm2022/stefankuburovic-ng-number-input.mjs', 'utf8').includes('tslib')) {
+if (readFileSync('dist/ng-number-input/fesm2022/kuburovicstefan-ng-number-input.mjs', 'utf8').includes('tslib')) {
   throw new Error('the bundle imports tslib; keep the dependency');
 }
 delete manifest.dependencies?.tslib;

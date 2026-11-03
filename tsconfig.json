@@ -9,7 +9,7 @@
     "noImplicitReturns": true,
     "noFallthroughCasesInSwitch": true,
     "paths": {
-      "@stefankuburovic/ng-number-input": ["./dist/ng-number-input"]
+      "@kuburovicstefan/ng-number-input": ["./dist/ng-number-input"]
     },
     "skipLibCheck": true,
     "isolatedModules": true,

@@ -1,4 +1,6 @@
-# @stefankuburovic/ng-number-input
+# @kuburovicstefan/ng-number-input
+
+> Formerly published as `@stefankuburovic/ng-number-input`. That name is unavailable on npm for now, so 1.0.1 and later are published here. The code and API are unchanged.
 
 Number and currency inputs for Angular forms. The field shows `1.234,50 €` while the form
 control holds `1234.5`.
@@ -11,13 +13,13 @@ control holds `1234.5`.
 - **2.7 kB** min+gzip, with no dependencies beyond `@angular/core` and `@angular/forms`.
 
 ```sh
-npm install @stefankuburovic/ng-number-input
+npm install @kuburovicstefan/ng-number-input
 ```
 
 ## Usage
 
 ```ts
-import { NumberInputDirective } from '@stefankuburovic/ng-number-input';
+import { NumberInputDirective } from '@kuburovicstefan/ng-number-input';
 
 @Component({
   imports: [ReactiveFormsModule, MatInputModule, NumberInputDirective],
